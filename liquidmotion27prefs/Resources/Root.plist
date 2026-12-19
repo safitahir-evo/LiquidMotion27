@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>General</string>
+			<key>footerText</key>
+			<string>iPadOS 27-inspired fluid app opening, closing, wallpaper zoom-out, and Home Screen depth animations tuned for iPad Pro 9.7 (A9X, 60Hz).</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.local.liquidmotion27</string>
+			<key>key</key>
+			<string>enabled</string>
+			<key>label</key>
+			<string>Enable LiquidMotion27</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSLinkListCell</string>
+			<key>default</key>
+			<integer>0</integer>
+			<key>defaults</key>
+			<string>com.local.liquidmotion27</string>
+			<key>detail</key>
+			<string>PSListItemsController</string>
+			<key>key</key>
+			<string>preset</string>
+			<key>label</key>
+			<string>Animation Preset</string>
+			<key>validTitles</key>
+			<array>
+				<string>iPadOS 27 Liquid (Default)</string>
+				<string>iPadOS 27 Snappy (60Hz)</string>
+				<string>iPadOS 27 Bouncy</string>
+				<string>Custom</string>
+			</array>
+			<key>validValues</key>
+			<array>
+				<integer>0</integer>
+				<integer>1</integer>
+				<integer>2</integer>
+				<integer>3</integer>
+			</array>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.local.liquidmotion27</string>
+			<key>key</key>
+			<string>respectReduceMotion</string>
+			<key>label</key>
+			<string>Respect Reduce Motion</string>
+		</dict>
+
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Visual Effects</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.local.liquidmotion27</string>
+			<key>key</key>
+			<string>enableWallpaperZoom</string>
+			<key>label</key>
+			<string>Smooth Wallpaper Zoom-Out</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.local.liquidmotion27</string>
+			<key>key</key>
+			<string>enableHomeDepth</string>
+			<key>label</key>
+			<string>Home Screen Depth Scale</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.local.liquidmotion27</string>
+			<key>key</key>
+			<string>enableBackdropDimBlur</string>
+			<key>label</key>
+			<string>Liquid Backdrop Blur &amp; Dim</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.local.liquidmotion27</string>
+			<key>key</key>
+			<string>enableFolderSpring</string>
+			<key>label</key>
+			<string>Match Folder &amp; Icon Zoom</string>
+		</dict>
+
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Custom Tuning (Set Preset to Custom)</string>
+			<key>footerText</key>
+			<string>Lower response = faster transition. Lower damping = more bounce/elasticity. Tap Respring if a change does not apply immediately.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSStaticTextCell</string>
+			<key>label</key>
+			<string>Open Response (Speed)</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>default</key>
+			<real>0.39</real>
+			<key>defaults</key>
+			<string>com.local.liquidmotion27</string>
+			<key>key</key>
+			<string>openResponse</string>
+			<key>max</key>
+			<real>0.75</real>
+			<key>min</key>
+			<real>0.18</real>
+			<key>showValue</key>
+			<true/>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSStaticTextCell</string>
+			<key>label</key>
+			<string>Open Damping (Bounce)</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>default</key>
+			<real>0.86</real>
+			<key>defaults</key>
+			<string>com.local.liquidmotion27</string>
+			<key>key</key>
+			<string>openDamping</string>
+			<key>max</key>
+			<real>1.05</real>
+			<key>min</key>
+			<real>0.60</real>
+			<key>showValue</key>
+			<true/>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSStaticTextCell</string>
+			<key>label</key>
+			<string>Close Response (Speed)</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>default</key>
+			<real>0.42</real>
+			<key>defaults</key>
+			<string>com.local.liquidmotion27</string>
+			<key>key</key>
+			<string>closeResponse</string>
+			<key>max</key>
+			<real>0.75</real>
+			<key>min</key>
+			<real>0.18</real>
+			<key>showValue</key>
+			<true/>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSStaticTextCell</string>
+			<key>label</key>
+			<string>Close Damping (Bounce)</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>default</key>
+			<real>0.89</real>
+			<key>defaults</key>
+			<string>com.local.liquidmotion27</string>
+			<key>key</key>
+			<string>closeDamping</string>
+			<key>max</key>
+			<real>1.05</real>
+			<key>min</key>
+			<real>0.60</real>
+			<key>showValue</key>
+			<true/>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSStaticTextCell</string>
+			<key>label</key>
+			<string>Wallpaper Zoom Scale</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>default</key>
+			<real>1.11</real>
+			<key>defaults</key>
+			<string>com.local.liquidmotion27</string>
+			<key>key</key>
+			<string>wallpaperScaleInApp</string>
+			<key>max</key>
+			<real>1.25</real>
+			<key>min</key>
+			<real>1.00</real>
+			<key>showValue</key>
+			<true/>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSStaticTextCell</string>
+			<key>label</key>
+			<string>Home Screen Depth Scale</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>default</key>
+			<real>0.89</real>
+			<key>defaults</key>
+			<string>com.local.liquidmotion27</string>
+			<key>key</key>
+			<string>homeScaleInApp</string>
+			<key>max</key>
+			<real>1.00</real>
+			<key>min</key>
+			<real>0.78</real>
+			<key>showValue</key>
+			<true/>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSStaticTextCell</string>
+			<key>label</key>
+			<string>Backdrop Dimming Intensity</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>default</key>
+			<real>0.30</real>
+			<key>defaults</key>
+			<string>com.local.liquidmotion27</string>
+			<key>key</key>
+			<string>dimmingAlphaInApp</string>
+			<key>max</key>
+			<real>0.60</real>
+			<key>min</key>
+			<real>0.00</real>
+			<key>showValue</key>
+			<true/>
+		</dict>
+
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Actions</string>
+		</dict>
+		<dict>
+			<key>action</key>
+			<string>applyAndRespring</string>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>Apply &amp; Respring</string>
+		</dict>
+		<dict>
+			<key>action</key>
+			<string>resetDefaults</string>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>Reset to Defaults</string>
+		</dict>
+	</array>
+	<key>title</key>
+	<string>LiquidMotion27</string>
+</dict>
+</plist>

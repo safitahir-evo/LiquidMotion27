@@ -1,0 +1,9 @@
+{
+	entry = {
+		bundle = LiquidMotion27Prefs;
+		cell = PSLinkCell;
+		detail = LM27RootListController;
+		isController = 1;
+		label = "LiquidMotion27";
+	};
+}

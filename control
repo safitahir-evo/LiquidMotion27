@@ -1,0 +1,9 @@
+Package: com.local.liquidmotion27
+Name: LiquidMotion27
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Brings smooth iPadOS 27-style fluid opening, closing, wallpaper zoom-out, and Home Screen depth animations to iPadOS 16 (tuned for A9X 60Hz).
+Maintainer: LiquidMotion27
+Author: LiquidMotion27
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
