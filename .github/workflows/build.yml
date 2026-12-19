@@ -28,6 +28,7 @@ jobs:
       - name: Build LiquidMotion27 (RootHide arm64)
         run: |
           find . -name "Makefile.make" -execdir mv {} Makefile \;
+          sed -i '' 's/LiquidMotion27Prefs_PRIVATE_FRAMEWORKS = Preferences/LiquidMotion27Prefs_LDFLAGS = -undefined dynamic_lookup/' liquidmotion27prefs/Makefile
           make package FINALPACKAGE=1 THEOS_PACKAGE_SCHEME=roothide
 
       - name: Upload DEB artifact
