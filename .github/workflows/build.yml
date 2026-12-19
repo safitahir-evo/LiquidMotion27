@@ -27,10 +27,13 @@ jobs:
 
       - name: Build LiquidMotion27 (RootHide arm64)
         run: |
+          PROJECT_DIR="$(dirname "$(find . -maxdepth 3 -name control -print -quit)")"
+          echo "Building in: $PROJECT_DIR"
+          cd "$PROJECT_DIR"
           make package FINALPACKAGE=1 THEOS_PACKAGE_SCHEME=roothide
 
       - name: Upload DEB artifact
         uses: actions/upload-artifact@v4
         with:
           name: LiquidMotion27-roothide-deb
-          path: packages/*.deb
+          path: "**/packages/*.deb"
